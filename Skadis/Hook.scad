@@ -21,3 +21,12 @@ translate([0, hook_depth + thickness, -bottom_height]) {
         cuboid([thickness, hook_height + thickness, thickness]);
     }
 }
+
+/*
+// This works nicely for angle = 45
+translate([0, hook_depth + thickness - 1, -bottom_height - 0.4]) {
+    rotate([hook_angle, 0, 0]) {
+        cuboid([thickness, hook_height + thickness, thickness]);
+    }
+}
+*/
