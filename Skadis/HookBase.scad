@@ -1,8 +1,8 @@
-thickness = 0.45;
-board_thickness = 0.52;
-height = 3.5;
-back_height = 1;
-middle_depth = 1.2;
+thickness = 4.5;
+board_thickness = 5.2;
+height = 35;
+back_height = 10;
+middle_depth = 12;
 
 $fn=32;
 
@@ -32,7 +32,7 @@ translate([0, -middle_depth + thickness, 0]) {
     cuboid([thickness, middle_depth, thickness]);
 }
 
-module cuboid(sizes, radius = 0.1) {
+module cuboid(sizes, radius = 1) {
     r2 = radius * 2;
     cubeSizes = [
         sizes[0] - r2,

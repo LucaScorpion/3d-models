@@ -1,9 +1,9 @@
 include<HookBase.scad>;
 
-bottom_height = 1.5;
-hook_depth = 1.5;
+bottom_height = 15;
+hook_depth = 15;
 hook_angle = 90;
-hook_height = 1;
+hook_height = 10;
 
 // Bottom.
 translate([0, 0, -bottom_height]) {
