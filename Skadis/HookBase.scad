@@ -1,7 +1,7 @@
 thickness = 4.5;
 board_thickness = 5.2;
 height = 35;
-back_height = 10;
+back_height = 7.5;
 middle_depth = 12;
 
 $fn=32;
