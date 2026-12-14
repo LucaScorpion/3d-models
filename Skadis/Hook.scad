@@ -1,22 +1,23 @@
 include<HookBase.scad>;
 
-bottom_height = 15;
 hook_depth = 15;
+
+/* [Hidden] */
+
+tail_height = 15;
 hook_angle = 90;
 hook_height = 10;
 
-// Bottom.
-translate([0, 0, -bottom_height]) {
-    cuboid([thickness, thickness, bottom_height + thickness]);
-}
+hook_base();
+hook_tail(tail_height);
 
 // Hook bottom.
-translate([0, 0, -bottom_height]) {
-    cuboid([thickness, hook_depth + thickness, thickness]);
+translate([0, 0, -tail_height]) {
+    cuboid([thickness, hook_depth + thickness * 2, thickness]);
 }
 
 // Hook front.
-translate([0, hook_depth + thickness, -bottom_height]) {
+translate([0, hook_depth + thickness * 2, -tail_height]) {
     rotate([hook_angle, 0, 0]) {
         cuboid([thickness, hook_height + thickness, thickness]);
     }
