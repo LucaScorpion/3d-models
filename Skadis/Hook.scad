@@ -1,31 +1,30 @@
 use<HookBase.scad>;
 
-thickness = 4.5;
 hook_depth = 15;
+
+// True for a 45 degree angle, false for straight up.
+hook_angled = true;
 
 /* [Hidden] */
 
-hook_angle = 90;
+thickness = 4.5;
+hook_angle = hook_angled ? 45 : 90;
 hook_height = 10;
 
-// Hook base and tail.
 hook(15);
+hook_bottom();
+hook_front();
 
-// Hook bottom.
-cuboid([thickness, hook_depth + thickness * 2, thickness]);
-
-// Hook front.
-translate([0, hook_depth + thickness * 2, 0]) {
-    rotate([hook_angle, 0, 0]) {
-        cuboid([thickness, hook_height + thickness, thickness]);
-    }
+module hook_bottom() {
+    cuboid([thickness, hook_depth + thickness * 2, thickness]);
 }
 
-/*
-// This works nicely for angle = 45
-translate([0, hook_depth + thickness - 1, -bottom_height - 0.4]) {
-    rotate([hook_angle, 0, 0]) {
-        cuboid([thickness, hook_height + thickness, thickness]);
+module hook_front() {
+    offsets = hook_angled ? [0, -1, -0.4] : [0, 0, 0];
+
+    translate([0, hook_depth + thickness * 2, 0] + offsets) {
+        rotate([hook_angle, 0, 0]) {
+            cuboid([thickness, hook_height + thickness, thickness]);
+        }
     }
 }
-*/
