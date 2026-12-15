@@ -3,18 +3,12 @@ board_thickness = 5.2;
 
 $fn=32;
 
-module cuboid(sizes, radius = 1) {
-    r2 = radius * 2;
-    cubeSizes = [
-        sizes[0] - r2,
-        sizes[1] - r2,
-        sizes[2] - r2,
-    ];
-    translate([radius, radius, radius]) {
-        minkowski() {
-            cube(cubeSizes);
-            sphere(radius);
-        }
+hook(15);
+
+module hook(tail_height) {
+    translate([0, 0, tail_height]) {
+        hook_base();
+        hook_tail(tail_height);
     }
 }
 
@@ -53,5 +47,20 @@ module hook_base() {
 module hook_tail(height) {
     translate([0, 0, -height]) {
         cuboid([thickness, thickness, height + thickness]);
+    }
+}
+
+module cuboid(sizes, radius = 1) {
+    r2 = radius * 2;
+    cubeSizes = [
+        sizes[0] - r2,
+        sizes[1] - r2,
+        sizes[2] - r2,
+    ];
+    translate([radius, radius, radius]) {
+        minkowski() {
+            cube(cubeSizes);
+            sphere(radius);
+        }
     }
 }
