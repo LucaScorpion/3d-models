@@ -2,6 +2,9 @@ include<Variables.scad>;
 use<HookBase.scad>;
 use<Hook.scad>;
 
+// Whether to add a bump at the bottom of the hook, for increased stability with higher attachments.
+bottom_bump = false;
+
 /* [Hidden] */
 
 // The height of the prismoid part of the hook.
@@ -14,12 +17,16 @@ hook();
 
 // Offset the hook bottom and front so that they sit at the top of the hook.
 translate([0, 0, hook_base_height - thickness - hook_height]) {
-    hook_bottom(thickness);
+    hook_bottom(thickness, false);
     hook_front(thickness, hook_height_base, false);
 
     translate([0, thickness * 2, thickness]) {
         triangular_prismoid(thickness, thickness, hook_height);
     }
+}
+
+if (bottom_bump) {
+    cuboid([thickness, thickness * 2, thickness]);
 }
 
 /*

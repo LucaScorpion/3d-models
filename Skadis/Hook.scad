@@ -9,11 +9,11 @@ hook_height = 10;
 hook_angled = true;
 
 hook(hook_tail);
-hook_bottom(hook_depth);
+hook_bottom(hook_depth, hook_angled);
 hook_front(hook_depth, hook_height, hook_angled);
 
-module hook_bottom(depth) {
-    yOffset = hook_angled ? -2.1 : 0;
+module hook_bottom(depth, angled) {
+    yOffset = angled ? -2.1 : 0;
     cuboid([thickness, depth + thickness * 2 + yOffset, thickness]);
 }
 
