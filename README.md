@@ -8,6 +8,14 @@ and you can find me on [Printables](https://www.printables.com/@LucaScorpion_521
 
 ## Models
 
+### Calendar hanger
+
+A simple ring with an angled peg, to hang a wall calendar or other lightweight items.
+Specifically made for use on concrete walls where you can't put a nail,
+but a calendar hole wouldn't fit over a screw.
+
+![](./Calendar%20hanger/Calendar%20hanger.png)
+
 ### Medicine box rack
 
 A holder for pillboxes/medicine boxes/blister packs, to keep your bathroom cabinets neatly organised.
@@ -19,6 +27,18 @@ A holder for pillboxes/medicine boxes/blister packs, to keep your bathroom cabin
 A holder for eye pencils, perfume testers, or any set of cylindrical items.
 
 ![](./Pencil%20holder/Pencil%20holder.png)
+
+### Skadis hook
+
+A hook for the IKEA SKADIS pegboard, with customizable sizes,
+and options for a straight or 45 degrees hook.
+
+![](./Skadis/Hook.png)
+
+The `HookBase` file contains just the part that clips onto the board, with an optional "tail".
+This can be used to create custom "hook" parts (like e.g. different shapes or sizes)
+
+![](./Skadis/HookBase.png)
 
 ### Skadis universal container
 
