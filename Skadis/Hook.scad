@@ -16,11 +16,12 @@ hook_bottom();
 hook_front();
 
 module hook_bottom() {
-    cuboid([thickness, hook_depth + thickness * 2, thickness]);
+    yOffset = hook_angled ? -2.1 : 0;
+    cuboid([thickness, hook_depth + thickness * 2 + yOffset, thickness]);
 }
 
 module hook_front() {
-    offsets = hook_angled ? [0, -1, -0.4] : [0, 0, 0];
+    offsets = hook_angled ? [0, -3, -0.4] : [0, 0, 0];
 
     translate([0, hook_depth + thickness * 2, 0] + offsets) {
         rotate([hook_angle, 0, 0]) {
