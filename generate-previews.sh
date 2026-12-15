@@ -7,5 +7,5 @@ for scad in **/*.scad; do
     output="${scad//.scad/}.png"
 
     echo "Rendering: $scad"
-    openscad -o "$output" "$scad"
+    openscad -o "$output" --imgsize=240,240 "$scad"
 done
