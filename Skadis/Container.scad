@@ -1,3 +1,5 @@
+include<Variables.scad>;
+
 inner_width = 80; // .1
 inner_height = 20; // .1
 inner_depth = 40; // .1
@@ -9,10 +11,8 @@ hooks_count = 2;
 
 /* [Hidden] */
 
-$fn = 16;
-
 // Preset dimensions.
-hook_width = 4.5;
+hook_width = thickness;
 hole_distance = 40;
 tiny = 0.001;
 
