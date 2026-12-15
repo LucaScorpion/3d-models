@@ -1,3 +1,5 @@
+use<Cuboid.scad>;
+use<HookBase.scad>;
 include<Variables.scad>;
 
 inner_width = 80; // .1
@@ -71,46 +73,24 @@ module hook() {
 }
 
 module box() {
-    module frontLeft() {
-        translate([wall_thickness / 2, container_depth - wall_thickness / 2, 0]) {
-            cylinder(h=container_height, d=wall_thickness);
-        }
-    }
-
-    module frontRight() {
-        translate([container_width - wall_thickness / 2, container_depth - wall_thickness / 2, 0]) {
-            cylinder(h=container_height, d=wall_thickness);
-        }
-    }
-
+    r = 0.5;
+    
     // Back (hooks side).
-    cube([container_width, hook_width, container_height]);
+    cuboid([container_width, hook_width, container_height], r);
 
     // Front.
-    hull() {
-        translate([wall_thickness, container_depth - wall_thickness, 0]) {
-            cube([inner_width, wall_thickness, container_height]);
-        }
-        frontLeft();
-        frontRight();
+    translate([0, container_depth - wall_thickness, 0]) {
+        cuboid([container_width, wall_thickness, container_height], r);
     }
 
     // Left.
-    hull() {
-        cube([wall_thickness, inner_depth + hook_width, container_height]);
-        frontLeft();
-    }
+    cuboid([wall_thickness, container_depth, container_height], r);
 
     // Right.
-    hull() {
-        translate([container_width - wall_thickness, 0, 0]) {
-            cube([wall_thickness, inner_depth + hook_width, container_height]);
-        }
-        frontRight();
+    translate([container_width - wall_thickness, 0, 0]) {
+        cuboid([wall_thickness, container_depth, container_height], r);
     }
 
     // Bottom.
-    translate([wall_thickness / 2, 0, 0]) {
-        cube([container_width - wall_thickness, container_depth - wall_thickness / 2, bottom_thickness]);
-    }
+    cuboid([container_width, container_depth, bottom_thickness], r);
 }

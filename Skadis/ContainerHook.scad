@@ -1,6 +1,7 @@
-include<Variables.scad>;
+use<Cuboid.scad>;
 use<HookBase.scad>;
 use<Hook.scad>;
+include<Variables.scad>;
 
 // Whether to add a bump at the bottom of the hook, for increased stability with higher attachments.
 bottom_bump = false;

@@ -1,3 +1,4 @@
+use<Cuboid.scad>;
 include<Variables.scad>;
 
 hook();
@@ -30,7 +31,7 @@ module hook_base() {
         cuboid([
             thickness,
             thickness * 2 + board_thickness,
-            thickness
+            thickness,
         ]);
     }
 
@@ -56,23 +57,5 @@ This is where the actual hook part would typically be attached.
 module hook_tail(height) {
     translate([0, 0, -height]) {
         cuboid([thickness, thickness, height + thickness]);
-    }
-}
-
-/*
-A cuboid with rounded edges.
-*/
-module cuboid(sizes, radius = 1) {
-    d = radius * 2;
-    cubeSizes = [
-        sizes[0] - d,
-        sizes[1] - d,
-        sizes[2] - d,
-    ];
-    translate([radius, radius, radius]) {
-        minkowski() {
-            cube(cubeSizes);
-            sphere(radius);
-        }
     }
 }

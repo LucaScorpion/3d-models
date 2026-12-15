@@ -1,5 +1,6 @@
-include<Variables.scad>;
+use<Cuboid.scad>;
 use<HookBase.scad>;
+include<Variables.scad>;
 
 hook_tail = 15;
 hook_depth = 15;
