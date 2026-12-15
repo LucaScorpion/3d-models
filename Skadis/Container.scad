@@ -29,7 +29,7 @@ fill_in = false;
 // Render.
 difference() {
     box();
-    
+
     translate([container_width / 2 - hooks_width / 2, 0, container_height]) {
         for (i = [0:hooks_count - 1]) {
             translate([i * hole_distance, 0, 0]) {
@@ -48,19 +48,19 @@ module hook() {
             // Fill in above top cutout.
             # cube(hook_width);
         }
-        
+
         // Top cutout.
         translate([0, 0, -top_cutout]) {
             translate([0, -tiny, 0]) {
                 cube([hook_width, hook_width + tiny * 2, top_cutout]);
             }
-            
+
             translate([0, 0, -bottom_to_top]) {
                 if (fill_in) {
                     // Fill in between bottom and top cutout.
                     # cube([hook_width, hook_width, bottom_to_top]);
                 }
-                
+
                 // Bottom cutout.
                 translate([0, -tiny, -hook_width * 2]) {
                     cube([hook_width, hook_width + tiny * 2, hook_width * 2]);
@@ -76,16 +76,16 @@ module box() {
             cylinder(h=container_height, d=wall_thickness);
         }
     }
-    
+
     module frontRight() {
         translate([container_width - wall_thickness / 2, container_depth - wall_thickness / 2, 0]) {
             cylinder(h=container_height, d=wall_thickness);
         }
     }
-    
+
     // Back (hooks side).
     cube([container_width, hook_width, container_height]);
-    
+
     // Front.
     hull() {
         translate([wall_thickness, container_depth - wall_thickness, 0]) {
@@ -94,13 +94,13 @@ module box() {
         frontLeft();
         frontRight();
     }
-    
+
     // Left.
     hull() {
         cube([wall_thickness, inner_depth + hook_width, container_height]);
         frontLeft();
     }
-    
+
     // Right.
     hull() {
         translate([container_width - wall_thickness, 0, 0]) {
@@ -108,7 +108,7 @@ module box() {
         }
         frontRight();
     }
-    
+
     // Bottom.
     translate([wall_thickness / 2, 0, 0]) {
         cube([container_width - wall_thickness, container_depth - wall_thickness / 2, bottom_thickness]);

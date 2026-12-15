@@ -28,24 +28,26 @@ A holder for eye pencils, perfume testers, or any set of cylindrical items.
 
 ![](./Pencil%20holder/Pencil%20holder.png)
 
-### Skadis hook
+### Skadis
 
-A hook for the IKEA SKADIS pegboard, with customizable sizes,
-and options for a straight or 45 degrees hook.
+The Skadis collection is a set of models designed to fit on the IKEA SKADIS pegboard system.
+These are inspired by the models from [CSD_Salzburg](https://www.thingiverse.com/thing:2853261),
+but made to be fully customizable rather than only providing preset sizes.
+
+It contains a hook, which has a customizable size and options for 45 and 90 degree angles.
 
 ![](./Skadis/Hook.png)
 
-The `HookBase` file contains just the part that clips onto the board, with an optional "tail".
-This can be used to create custom "hook" parts (like e.g. different shapes or sizes)
+Then there is a container, which can be sized in all three dimensions, with a specific hook.
+
+![](./Skadis/Container.png)
+![](./Skadis/ContainerHook.png)
+
+The hook models are all based on a hook base,
+which contains just the part of that hooks into the pegboard with an optional "tail" extending down.
+This can be used to easily model hooks with custom hangers, like different sizes and shapes.
 
 ![](./Skadis/HookBase.png)
-
-### Skadis universal container
-
-A universal container designed to fit the IKEA SKADIS pegboard system,
-based on the universal hook from [CSD_Salzburg](https://www.thingiverse.com/thing:2853261).
-
-![](./Skadis/Universal%20container.png)
 
 ### Spool holder
 

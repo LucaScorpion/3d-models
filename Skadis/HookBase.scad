@@ -1,6 +1,6 @@
 include<Variables.scad>;
 
-hook(15);
+hook();
 
 /*
 The hook base and tail combined.
@@ -63,11 +63,11 @@ module hook_tail(height) {
 A cuboid with rounded edges.
 */
 module cuboid(sizes, radius = 1) {
-    r2 = radius * 2;
+    d = radius * 2;
     cubeSizes = [
-        sizes[0] - r2,
-        sizes[1] - r2,
-        sizes[2] - r2,
+        sizes[0] - d,
+        sizes[1] - d,
+        sizes[2] - d,
     ];
     translate([radius, radius, radius]) {
         minkowski() {
