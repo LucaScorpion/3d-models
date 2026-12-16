@@ -49,14 +49,15 @@ needs_render() {
 
 rendered=0
 for scad in **/*.scad; do
-    output="${scad%.scad}.png"
+    output="images/${scad%.scad}.png"
 
     if ! $all && [[ -f $output ]] && ! needs_render "$scad"; then
         continue
     fi
 
     echo "Rendering: $scad"
-    openscad -o "$output" --imgsize=240,240 "$scad"
+    mkdir -p "$(dirname "$output")"
+    openscad -o "$output" --imgsize=240,240 -q "$scad"
     rendered=$((rendered + 1))
 done
 

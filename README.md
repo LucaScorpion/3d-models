@@ -14,19 +14,19 @@ A simple ring with an angled peg, to hang a wall calendar or other lightweight i
 Specifically made for use on concrete walls where you can't put a nail,
 but a calendar hole wouldn't fit over a screw.
 
-![](./Calendar%20hanger/Calendar%20hanger.png)
+![](./images/Calendar%20hanger/Calendar%20hanger.png)
 
 ### Medicine box rack
 
 A holder for pillboxes/medicine boxes/blister packs, to keep your bathroom cabinets neatly organised.
 
-![](./Medicine%20box%20rack/Medicine%20box%20rack.png)
+![](./images/Medicine%20box%20rack/Medicine%20box%20rack.png)
 
 ### Pencil holder
 
 A holder for eye pencils, perfume testers, or any set of cylindrical items.
 
-![](./Pencil%20holder/Pencil%20holder.png)
+![](./images/Pencil%20holder/Pencil%20holder.png)
 
 ### Skadis
 
@@ -36,27 +36,32 @@ but made to be fully customizable rather than only providing preset sizes.
 
 It contains a hook, which has a customizable size and options for 45 and 90 degree angles.
 
-![](./Skadis/Hook.png)
+![](./images/Skadis/Hook.png)
 
-Then there is a container, which can be sized in all three dimensions, with a specific hook.
+The container can be sized in all three dimensions, and has a specific hook.
 
-![](./Skadis/Container.png)
-![](./Skadis/ContainerHook.png)
+![](./images/Skadis/Container.png)
+![](./images/Skadis/ContainerHook.png)
+
+The fork is a hook base with two extensions, so items can be hung on the prongs.
+This also uses the container hook, optionally with bottom bump for stability.
+
+![](./images/Skadis/Fork.png)
 
 The hook models are all based on a hook base,
 which contains just the part of that hooks into the pegboard with an optional "tail" extending down.
 This can be used to easily model hooks with custom hangers, like different sizes and shapes.
 
-![](./Skadis/HookBase.png)
+![](./images/Skadis/HookBase.png)
 
 ### Spool holder
 
 A custom spool holder for your 3D printer, designed for ball bearings.
 
-![](./Spool%20holder/Spool%20holder.png)
+![](./images/Spool%20holder/Spool%20holder.png)
 
 ### Tablet wall mount
 
 A universal tablet wall mount, with a slot for an angled magnetic charger.
 
-![](./Tablet%20wall%20mount/Tablet%20wall%20mount.png)
+![](./images/Tablet%20wall%20mount/Tablet%20wall%20mount.png)
