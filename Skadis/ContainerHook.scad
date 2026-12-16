@@ -14,7 +14,7 @@ hook_height = 5;
 // The height of the hook front, so that it transfers nicely into the prismoid.
 hook_height_base = 2;
 
-hook();
+hook_base();
 
 // Offset the hook bottom and front so that they sit at the top of the hook.
 translate([0, 0, hook_base_height - thickness - hook_height]) {

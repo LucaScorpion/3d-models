@@ -9,9 +9,17 @@ hook_height = 10;
 // True for a 45 degree angle, false for straight up.
 hook_angled = true;
 
-hook(hook_tail);
-hook_bottom(hook_depth, hook_angled);
-hook_front(hook_depth, hook_height, hook_angled);
+hook(hook_tail, hook_depth, hook_height, hook_angled);
+
+module hook(tail, depth, height, angled) {
+    hook_base(tail);
+    hook_bottom_front(depth, height, angled);
+}
+
+module hook_bottom_front(depth, height, angled) {
+    hook_bottom(depth, angled);
+    hook_front(depth, height, angled);
+}
 
 module hook_bottom(depth, angled) {
     yOffset = angled ? -2.1 : 0;

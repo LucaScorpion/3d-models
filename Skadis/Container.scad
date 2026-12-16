@@ -26,7 +26,7 @@ container_width = inner_width + wall_thickness * 2;
 container_height = inner_height + bottom_thickness;
 container_depth = inner_depth + wall_thickness + hook_thickness;
 
-hooks_width = hooks_count * hook_thickness + (hooks_count - 1) * (hole_distance - hook_thickness);
+hooks_width = hooks_count + (hooks_count - 1) * hole_distance;
 
 container();
 
