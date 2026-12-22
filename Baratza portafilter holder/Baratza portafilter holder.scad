@@ -11,6 +11,8 @@ prongs_depth = 45;
 /* [Hidden] */
 
 $fn = 32;
+roundness = 2;
+
 prongs_radius = prongs_diameter / 2;
 portafilter_radius = portafilter_diameter / 2;
 
@@ -28,7 +30,22 @@ module base() {
 }
 
 module base_back() {
-    // TODO
+    ring_width = 8;
+    outer_diameter = portafilter_diameter + ring_width * 2;
+    margin = 1;
+
+    translate([0, prongs_depth, 0]) {
+        intersection() {
+            difference() {
+                cylindroid(base_height, outer_diameter, roundness, center = true);
+                cylinder(base_height + margin * 2, d = portafilter_diameter, center = true);
+            }
+            // Keep only the +Y half.
+            translate([-outer_diameter / 2 - margin, 0, -base_height / 2 - margin]) {
+                cube([outer_diameter + margin * 2, outer_diameter / 2 + margin, base_height + margin * 2]);
+            }
+        }
+    }
 }
 
 module base_right() {
@@ -39,7 +56,7 @@ module base_right() {
     
     difference() {
         translate([half_width - width, 0, -base_height / 2]) {
-            cuboid([width, prongs_depth, base_height], prongs_radius);
+            cuboid([width, prongs_depth, base_height], roundness);
         }
         prong_right();
     }
