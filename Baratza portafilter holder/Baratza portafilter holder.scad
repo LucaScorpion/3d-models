@@ -34,7 +34,7 @@ module base_back() {
     outer_diameter = portafilter_diameter + ring_width * 2;
     margin = 1;
 
-    translate([0, prongs_depth, 0]) {
+    translate([0, portafilter_depth - outer_diameter / 2, 0]) {
         intersection() {
             difference() {
                 cylindroid(base_height, outer_diameter, roundness, center = true);
