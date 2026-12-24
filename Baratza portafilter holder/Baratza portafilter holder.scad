@@ -1,11 +1,11 @@
 use<Cuboid.scad>
 use<Cylindroid.scad>
 
-portafilter_diameter = 60;
+portafilter_diameter = 62;
 portafilter_depth = 55;
 
-prongs_diameter = 10;
-prongs_between = 87;
+prongs_diameter = 11;
+prongs_between = 86;
 prongs_depth = 45;
 
 /* [Hidden] */
