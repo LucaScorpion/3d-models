@@ -8,6 +8,15 @@ and you can find me on [Printables](https://www.printables.com/@LucaScorpion_521
 
 ## Models
 
+## Baratza portafilter holder
+
+A portafilter guide for the Baratza Sette 30,
+so you can hold a portafilter directly under the grinder rather than having to transfer coffee grounds from the plastic cup.
+The default parameters are set for a De'Longhi Dedica portafilter,
+but everything can be changed to fit other portafilters.
+
+![](./images/Baratza%20portafilter%20holder/Baratza%20portafilter%20holder.png)
+
 ### Calendar hanger
 
 A simple ring with an angled peg, to hang a wall calendar or other lightweight items.
