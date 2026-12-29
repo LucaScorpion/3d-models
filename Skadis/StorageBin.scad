@@ -21,7 +21,6 @@ front_angled = true;
 
 // Preset dimensions.
 hole_distance = 40;
-tiny = 0.001;
 front_angle = front_angled ? 45 : 0;
 
 // Calculated outer dimensions.
