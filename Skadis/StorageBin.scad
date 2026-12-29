@@ -28,22 +28,22 @@ container_width = inner_width + wall_thickness * 2;
 container_height = inner_height + bottom_thickness;
 container_depth = inner_depth + wall_thickness + hook_thickness;
 
-hooks_width = hooks_count + (hooks_count - 1) * hole_distance;
+hooks_width = hook_thickness + (hooks_count - 1) * hole_distance;
 
 container();
 
 module container() {
     difference() {
-    box();
+        box();
 
-    translate([container_width / 2 - hooks_width / 2, 0, container_height]) {
-        for (i = [0:hooks_count - 1]) {
-            translate([i * hole_distance, 0, 0]) {
-                hook_cutout(bottom_hook_bump);
+        translate([(container_width - hooks_width) / 2, 0, container_height]) {
+            for (i = [0:hooks_count - 1]) {
+                translate([i * hole_distance, 0, 0]) {
+                    hook_cutout(bottom_hook_bump, false);
+                }
             }
         }
     }
-}
 }
 
 module box() {
