@@ -3,9 +3,9 @@ use<HookBase.scad>;
 use<HookCutout.scad>;
 include<Variables.scad>;
 
-inner_width = 80; // .1
-inner_height = 20; // .1
-inner_depth = 40; // .1
+inner_width = 75; // .1
+inner_height = 30; // .1
+inner_depth = 50; // .1
 
 wall_thickness = 1.2; // .1
 bottom_thickness = 1.2; // .1
