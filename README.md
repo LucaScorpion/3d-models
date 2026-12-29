@@ -52,6 +52,11 @@ The container can be sized in all three dimensions, and has a specific hook.
 ![](./images/Skadis/Container.png)
 ![](./images/Skadis/ContainerHook.png)
 
+The storage bin is a slightly modified version of the container,
+with a more open, angled front.
+
+![](./images/Skadis/StorageBin.png)
+
 The fork is a hook base with two extensions, so items can be hung on the prongs.
 This also uses the container hook, optionally with bottom bump for stability.
 
