@@ -59,6 +59,17 @@ module box() {
     translate([0, container_depth - wall_thickness, front_z_offset]) {
         rotate([-front_angle, 0, 0]) {
             cuboid([container_width, wall_thickness, front_length], r);
+
+            // Angled sides.
+            if (front_angled) {
+                translate([0, -front_length + wall_thickness, 0]) {
+                    cuboid([wall_thickness, front_length, front_length], r);
+
+                    translate([container_width - wall_thickness, 0, 0]) {
+                        cuboid([wall_thickness, front_length, front_length], r);
+                    }
+                }
+            }
         }
     }
 
