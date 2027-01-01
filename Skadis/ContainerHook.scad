@@ -14,20 +14,25 @@ hook_height = 5;
 // The height of the hook front, so that it transfers nicely into the prismoid.
 hook_height_base = 2;
 
-hook_base();
+// Slightly scale the width, so it fits more nicely in the container slot.
+scale_x = 0.95;
 
-// Offset the hook bottom and front so that they sit at the top of the hook.
-translate([0, 0, hook_base_height - thickness - hook_height]) {
-    hook_bottom(thickness, false);
-    hook_front(thickness, hook_height_base, false);
+scale([scale_x, 1, 1]) {
+    hook_base();
 
-    translate([0, thickness * 2, thickness]) {
-        triangular_prismoid(thickness, thickness, hook_height);
+    // Offset the hook bottom and front so that they sit at the top of the hook.
+    translate([0, 0, hook_base_height - thickness - hook_height]) {
+        hook_bottom(thickness, false);
+        hook_front(thickness, hook_height_base, false);
+
+        translate([0, thickness * 2, thickness]) {
+            triangular_prismoid(thickness, thickness, hook_height);
+        }
     }
-}
 
-if (bottom_bump) {
-    cuboid([thickness, thickness * 2, thickness]);
+    if (bottom_bump) {
+        cuboid([thickness, thickness * 2, thickness]);
+    }
 }
 
 /*
